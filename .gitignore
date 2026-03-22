@@ -1,0 +1,14 @@
+# Virtual Environments
+venv/
+.venv/
+
+# Environment Variables & Secrets
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary Storage for Images
+temp/
